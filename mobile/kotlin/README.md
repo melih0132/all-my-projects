@@ -17,12 +17,12 @@ Material 3 samples covering state, lists, input, and simple animations.
 
 ```
 kotlin/
-├── Affirmations/
-├── DiceRoller/
-├── HappyBirthday/
-├── Lemonade/
-├── TipTime/
-└── Woof/
+├── affirmations/
+├── dice-roller/
+├── happy-birthday/
+├── lemonade/
+├── tip-time/
+└── woof/
 ```
 
 ## Run

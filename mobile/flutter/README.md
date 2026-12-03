@@ -11,15 +11,15 @@ Introductory and course apps covering state, networking, and Firebase-backed eve
 - Flutter, Dart
 - Provider
 - HTTP, geolocation
-- Firebase (event_poll)
+- Firebase (event-poll)
 
 ## Layout
 
 ```
 flutter/
-├── event_poll/
-├── namer_app/
-└── weather_app/
+├── event-poll/
+├── namer-app/
+└── weather-app/
 ```
 
 ## Run

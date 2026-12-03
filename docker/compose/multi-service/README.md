@@ -22,7 +22,7 @@ Compose orchestration of multiple datastores on one network, with a status page 
 ## Layout
 
 ```
-05-multi-service-stack/
+multi-service/
 ├── index.php
 ├── Dockerfile
 ├── docker-compose.yml

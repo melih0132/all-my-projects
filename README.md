@@ -11,12 +11,12 @@ Work is grouped by domain: showcase apps, .NET, Docker labs, mobile, Python, and
 - C#, Python, PHP, JavaScript, TypeScript, Dart, Swift, Kotlin
 - .NET, Laravel, React, Vue, Next.js, Flutter, Unity, Phaser
 - PostgreSQL, MySQL, SQLite, Power BI
-- Docker, Docker Compose
+- Docker, Docker Compose, Kubernetes
 
 ## Layout
 
 ```
-├── docker/      → Container labs (basics, compose, projects)
+├── docker/      → Container labs (basics, compose, k8s, projects)
 ├── dotnet/      → WPF, ASP.NET, WinUI, Unity
 ├── mobile/      → Flutter, Kotlin, Swift
 ├── python/      → Applications and academic exercises

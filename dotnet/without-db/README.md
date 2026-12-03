@@ -16,7 +16,9 @@ Small learning projects focused on C#, XAML, and desktop UX.
 
 ```
 without-db/
-├── csharp/              → Console apps
+├── csharp/
+│   ├── bank-account/
+│   └── demineur-console/
 └── wpf/
     └── evit-shuriken/   → WPF action game
 ```

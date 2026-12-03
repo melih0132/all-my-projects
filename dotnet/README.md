@@ -20,7 +20,7 @@ dotnet/
 ├── with-db/       → DB-backed WPF (dortan-app)
 ├── without-db/    → Console and WPF (evit-shuriken)
 ├── net-core/      → film/series APIs, WinUI, currency converter, console
-└── unity/         → KUBE
+└── unity/         → kube
 ```
 
 ## Run

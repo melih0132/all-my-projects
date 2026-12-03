@@ -20,7 +20,7 @@ First lab: build and run a labeled container that prints a greeting.
 ## Layout
 
 ```
-01-basic-containers/
+alpine-container/
 ├── Dockerfile
 └── README.md
 ```

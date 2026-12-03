@@ -39,7 +39,7 @@ FilmRatingsApp/
 ## Run
 
 ```bash
-# from solution root FilmRatingsApp/
+# from solution root film-ratings-app/
 dotnet build FilmRatingsApp/FilmRatingsApp.csproj
 # prefer Visual Studio: set FilmRatingsApp as startup project and Run
 ```

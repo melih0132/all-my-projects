@@ -11,12 +11,12 @@ Symmetric and asymmetric demos plus modular arithmetic helpers used in coursewor
 - AES and Caesar ciphers
 - RSA encrypt/decrypt scripts
 - Modular exponentiation and inverse
-- Euler totient and hashlib demos
+- Euler totient and Hamming code demos
 
 ## Stack
 
 - Python 3
-- Standard library (`hashlib`, etc.)
+- Standard library
 
 ## Layout
 

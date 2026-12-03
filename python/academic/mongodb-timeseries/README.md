@@ -4,7 +4,7 @@ Python ingestion scripts and aggregation query notes for MongoDB time-series lab
 
 ## Overview
 
-Local-only credentials via placeholders in `script_python/conf/`.
+Local-only credentials via placeholders in `scripts/conf/`.
 
 ## Stack
 
@@ -14,7 +14,7 @@ Local-only credentials via placeholders in `script_python/conf/`.
 
 ```
 mongodb-timeseries/
-├── script_python/
+├── scripts/
 └── requetes_aggregation.js
 ```
 
@@ -22,6 +22,6 @@ mongodb-timeseries/
 
 ```bash
 # edit conf placeholders, then:
-cd script_python
+cd scripts
 python timeseries_sensors.py
 ```

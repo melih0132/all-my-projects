@@ -22,7 +22,7 @@ Level navigation, collisions, death animation, and a main menu. Used to practice
 ## Layout
 
 ```
-KUBE/
+kube/
 ├── Apprentissage/     → Unity project
 └── README.md
 ```

@@ -21,7 +21,7 @@ Frontend workflow lab: install npm deps in the image and compile styles from mou
 ## Layout
 
 ```
-02-sass-compilation/
+sass-compilation/
 ├── css/
 ├── scss/
 ├── index.html

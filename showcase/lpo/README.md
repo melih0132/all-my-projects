@@ -24,10 +24,15 @@ Model observers, species, sites, and counts in PostgreSQL, then analyze with Exc
 
 ```
 lpo/
-├── 1_Modelisation/
-├── 2_Insert_Query/
-├── 3_View_Stat/
-└── 4_PowerBI/
+├── 01-modelisation/
+├── 02-insert-query/
+│   ├── csv-excel/
+│   ├── insert-sql/
+│   └── insert-txt/
+├── 03-view-stat/
+├── 04-powerbi/
+├── script-oiseau-fonctionnel.sql
+└── script-oiseau-fonctionnel.txt
 ```
 
 ## Run

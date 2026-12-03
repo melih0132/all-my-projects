@@ -21,7 +21,7 @@ Two-service stack: Node backend and MongoDB on a shared bridge network with a na
 ## Layout
 
 ```
-03-nodejs-mongodb/
+nodejs-mongodb/
 ├── server.js
 ├── package.json
 ├── Dockerfile

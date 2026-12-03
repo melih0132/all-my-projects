@@ -14,15 +14,15 @@ Extracted lab scripts only.
 
 ```
 optimisation/
-├── prog-lin-simple.py
-├── prog-lin-complexe.py
-├── simplex-5.py
-├── ga-5.py
-└── td1-*.py …
+├── prog_lin_simple.py
+├── prog_lin_complexe.py
+├── simplex_5.py
+├── ga_5.py
+└── td1_*.py …
 ```
 
 ## Run
 
 ```bash
-python prog-lin-simple.py
+python prog_lin_simple.py
 ```

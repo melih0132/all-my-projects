@@ -16,9 +16,9 @@ Gameplay, physics, and editor workflow practice under `dotnet/unity`.
 
 ```
 unity/
-└── KUBE/
+└── kube/
 ```
 
 ## Run
 
-Open `KUBE` in Unity Hub and follow its README.
+Open `kube` in Unity Hub and follow its README.

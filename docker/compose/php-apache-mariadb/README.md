@@ -23,7 +23,7 @@ Compose lab for a classic LAMP-style trio, plus sample GitLab CI pipeline files.
 ## Layout
 
 ```
-04-php-apache-mariadb/
+php-apache-mariadb/
 ├── index.php
 ├── Dockerfile
 ├── docker-compose.yml

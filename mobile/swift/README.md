@@ -17,11 +17,11 @@ Document browsing, Pokémon trainer management, playgrounds, and UIKit study gui
 
 ```
 swift/
-├── DocumentApp/
-├── PokemonProjectGuides/
-├── PokemonTrainerManager/
-├── SwiftPlaygrounds/
-└── SwiftUIKitStudyGuide/
+├── document-app/
+├── pokemon-project-guides/
+├── pokemon-trainer-manager/
+├── swift-playgrounds/
+└── swift-uikit-study-guide/
 ```
 
 ## Run
