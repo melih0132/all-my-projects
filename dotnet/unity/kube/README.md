@@ -25,7 +25,6 @@ Level navigation, collisions, death animation, and a main menu (23 levels in the
 kube/
 ├── unity-project/          → Unity project (prototype / sandbox)
 ├── build/                  → Local Windows build (Kube.exe, gitignored)
-├── presentation-unity.pdf  → Unity course slides
 └── README.md
 ```
 

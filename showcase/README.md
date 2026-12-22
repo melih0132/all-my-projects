@@ -16,6 +16,7 @@ Full-stack and data projects. Some folders are redirects to dedicated GitHub rep
 
 ```
 showcase/
+├── helvetic-events/          → Case study → heva-events.netlify.app (private repo)
 ├── la-guilde-des-seigneurs/  → Redirect → oeoecbien/symfony-project
 ├── lpo/                      → Bird counting (PostgreSQL, Power BI)
 ├── shared-ia/                → Redirect → melih0132/shared-ia
