@@ -1,0 +1,11 @@
+# Exclude generated Flutter platform runners from GitHub Linguist language stats
+# (prevents C++, C, CMake, and Objective-C boilerplate from skewing repo languages)
+mobile/flutter/*/windows/** linguist-generated=true
+mobile/flutter/*/linux/** linguist-generated=true
+mobile/flutter/*/macos/** linguist-generated=true
+mobile/flutter/*/ios/** linguist-generated=true
+mobile/flutter/*/android/** linguist-generated=true
+mobile/flutter/*/web/** linguist-generated=true
+
+# Mark third-party Unity Asset Store pack as vendored
+dotnet/unity/kube/unity-project/Assets/Simple*Modular*Dungeon/** linguist-vendored=true

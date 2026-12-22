@@ -24,7 +24,8 @@ Create or select activities, book date ranges, and filter records. UI binds to P
 
 ```
 dortan-app/
-└── Dortan_IHM/
+├── Dortan_IHM/
+└── fonctionnalites.pdf
 ```
 
 ## Run

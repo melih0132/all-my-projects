@@ -25,7 +25,7 @@ Dodge projectiles, react quickly, and move between menu and game-over screens wi
 evit-shuriken/
 ├── MainWindow.xaml
 ├── EntreeEnJeu.xaml
-└── NinjaJeu.sln
+└── EvitShuriken.sln
 ```
 
 ## Run
@@ -34,4 +34,4 @@ evit-shuriken/
 cd dotnet/without-db/wpf/evit-shuriken
 ```
 
-Open `NinjaJeu.sln` in Visual Studio and run.
+Open `EvitShuriken.sln` in Visual Studio and run.

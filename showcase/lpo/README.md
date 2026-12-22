@@ -27,12 +27,10 @@ lpo/
 ├── 01-modelisation/
 ├── 02-insert-query/
 │   ├── csv-excel/
-│   ├── insert-sql/
-│   └── insert-txt/
+│   └── insert-sql/
 ├── 03-view-stat/
 ├── 04-powerbi/
-├── script-oiseau-fonctionnel.sql
-└── script-oiseau-fonctionnel.txt
+└── script-oiseau-fonctionnel.sql
 ```
 
 ## Run

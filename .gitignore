@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+**/bin/
+**/obj/
+**/dist/
+**/build/
+
+# IDE & Editor
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vscode/
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unity generated & builds
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+*_BurstDebugInformation_DoNotShip/
+dotnet/unity/kube/build/

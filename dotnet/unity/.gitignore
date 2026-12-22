@@ -1,3 +1,4 @@
+# Unity generated folders
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -6,5 +7,32 @@
 [Ll]ogs/
 UserSettings/
 MemoryCaptures/
+
+# Asset Store & packages
 Assets/AssetStoreTools*
 Packages/com.unity.package-manager-ui
+
+# Visual Studio / Rider generated project files
+.vs/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Compiled Windows builds
+*.exe
+*.dll
+*_Data/
+MonoBleedingEdge/
+*_BurstDebugInformation_DoNotShip/
