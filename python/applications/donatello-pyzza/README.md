@@ -62,9 +62,8 @@ DonatelloPyzza est un environnement d'apprentissage par renforcement éducatif q
 ### Installation
 
 ```bash
-# 1. Cloner le repository
-git clone https://github.com/oeoecbien/ai.git
-cd ai/DonatelloPyzza
+# 1. Aller dans le dossier du projet
+cd python/applications/donatello-pyzza
 
 # 2. Créer un environnement virtuel (recommandé)
 python -m venv venv
@@ -511,7 +510,7 @@ Ce projet est sous licence **Free for non-commercial use**.
 ## Auteurs
 
 - **Mickaël Bettinelli** - *Développement principal* - [@MilowB](https://github.com/MilowB)
-- **Contributeur** - Melih CETINKAYA - [@oeoecbien](https://github.com/oeoecbien)
+- **Contributeur** - Melih CETINKAYA - [@melih0132](https://github.com/melih0132)
 
 ---
 

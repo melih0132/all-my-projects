@@ -14,8 +14,8 @@ Dedicated repository for backend, web, mobile, Pi bridge, and TimescaleDB. This 
 
 ## Layout
 
-External layout: `docs/`, `backend/`, `web/`, `mobile/`, `raspberry/`, `db/`, `zwave-js/`. Repo: [oeoecbien/smarthome-lite](https://github.com/oeoecbien/smarthome-lite)
+External layout: `docs/`, `backend/`, `web/`, `mobile/`, `raspberry/`, `db/`, `zwave-js/`. Repo: [melih0132/smarthome-lite](https://github.com/melih0132/smarthome-lite)
 
 ## Run
 
-Use the dedicated repository: [oeoecbien/smarthome-lite](https://github.com/oeoecbien/smarthome-lite)
+Use the dedicated repository: [melih0132/smarthome-lite](https://github.com/melih0132/smarthome-lite)

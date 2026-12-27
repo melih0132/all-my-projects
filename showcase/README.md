@@ -8,7 +8,7 @@ Full-stack and data projects. Some folders are redirects to dedicated GitHub rep
 
 ## Stack
 
-- .NET, Vue, Laravel, Node.js, React, FastAPI, Symfony
+- .NET, Vue, Laravel, Node.js, React, FastAPI
 - PostgreSQL, TimescaleDB, MySQL, Power BI
 - Socket.io, OpenAI, Kotlin, Z-Wave
 
@@ -17,7 +17,6 @@ Full-stack and data projects. Some folders are redirects to dedicated GitHub rep
 ```
 showcase/
 ├── helvetic-events/          → Case study → heva-events.netlify.app (private repo)
-├── la-guilde-des-seigneurs/  → Redirect → oeoecbien/symfony-project
 ├── lpo/                      → Bird counting (PostgreSQL, Power BI)
 ├── shared-ia/                → Redirect → melih0132/shared-ia
 ├── smarthome-lite/           → Redirect → melih0132/smarthome-lite
