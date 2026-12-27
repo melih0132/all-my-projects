@@ -1,10 +1,10 @@
 # Swift Projects
 
-iOS apps and study material using Swift and UIKit.
+Native iOS apps built with Swift and UIKit.
 
 ## Overview
 
-Document browsing, Pokémon trainer management, playgrounds, and UIKit study guides.
+Document browsing and Pokémon trainer management applications in Swift / UIKit.
 
 ## Stack
 
@@ -15,15 +15,12 @@ Document browsing, Pokémon trainer management, playgrounds, and UIKit study gui
 
 ## Layout
 
-```
+```text
 swift/
 ├── document-app/
-├── pokemon-project-guides/
-├── pokemon-trainer-manager/
-├── swift-playgrounds/
-└── swift-uikit-study-guide/
+└── pokemon-trainer-manager/
 ```
 
 ## Run
 
-Open a child Xcode project or playground and run in the simulator.
+Open a child folder's `.xcodeproj` in Xcode and run on the iOS Simulator.

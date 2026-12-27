@@ -1,36 +1,33 @@
 # Python Projects
 
-Applications, utilities, and academic exercises in Python.
+Applications, AI/RL tools, and applied math/data labs in Python.
 
 ## Overview
 
-Desktop apps (Tkinter), CLI utilities, IoT/MQTT and RL samples, plus algorithms, cryptography, ML, optimisation, and MongoDB time-series labs.
+Reinforcement learning (Q-Learning), AI-powered music file renamer, IoT/MQTT game, Tkinter/SQLite desktop tool, plus machine learning, MongoDB time-series, optimization, and cryptography labs.
 
 ## Stack
 
 - Python 3
-- Tkinter, SQLite
-- NumPy, Matplotlib
+- Pygame, Tkinter, SQLite
+- NumPy, Matplotlib, scikit-learn
 - MQTT, MongoDB drivers
-- OpenAI API (file-renamer)
+- OpenAI API, mutagen (`file-renamer`)
 
 ## Layout
 
-```
+```text
 python/
 ├── applications/
-│   ├── quiz-game/
-│   ├── ranking/
-│   ├── donatello-pyzza/
-│   ├── iot-spy-game/
-│   └── utilities/
-│       └── file-renamer/
-└── academic/
-    ├── algorithms/
-    ├── cryptography/
-    ├── ml-basics/
-    ├── mongodb-timeseries/
-    └── optimisation/
+│   ├── donatello-pyzza/     → Q-Learning reinforcement learning agent (Pygame)
+│   ├── file-renamer/        → Music filename & tag normalizer with OpenAI API
+│   ├── iot-spy-game/        → IoT MQTT sensor & server game loop
+│   └── ranking/             → Desktop CRUD ranking manager (Tkinter + SQLite)
+└── labs/
+    ├── cryptography/        → RSA, AES, modular arithmetic
+    ├── ml-basics/           → Classification & linear regression
+    ├── mongodb-timeseries/  → Time-series ingestion & aggregation
+    └── optimisation/        → Linear programming, simplex & genetic algorithms
 ```
 
 ## Run

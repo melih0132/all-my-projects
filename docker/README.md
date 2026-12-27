@@ -1,10 +1,10 @@
-# Docker
+# Docker & Kubernetes
 
-Progressive container labs from a single image to Compose stacks, Kubernetes, and fuller apps.
+Containerized multi-service stacks, Kubernetes deployments, and production-ready CI/CD apps.
 
 ## Overview
 
-Four stages: image basics, Compose services, a Kubernetes sample app, then multi-service todo applications with CI.
+Three stages: Docker Compose multi-service stacks, a Kubernetes sample application, and production todo applications with CI pipelines.
 
 ## Stack
 
@@ -15,11 +15,8 @@ Four stages: image basics, Compose services, a Kubernetes sample app, then multi
 
 ## Layout
 
-```
+```text
 docker/
-├── basics/
-│   ├── alpine-container/
-│   └── sass-compilation/
 ├── compose/
 │   ├── nodejs-mongodb/
 │   ├── php-apache-mariadb/

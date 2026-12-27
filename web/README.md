@@ -1,28 +1,22 @@
 # Web Projects
 
-PHP back-end exercises, front-end labs, and Phaser games.
-
-## Overview
-
-OOP/MVC PHP samples, DOM/AJAX front labs, a typing site, and Socket.io Phaser chats.
+Realtime browser games and chat applications built with Phaser 3 and Socket.io.
 
 ## Stack
 
-- PHP, MySQL, MVC
-- HTML, CSS, JavaScript
-- Phaser 3, Node.js, Express, Socket.io
+- Phaser 3, JavaScript
+- Node.js, Express, Socket.io
 
 ## Layout
 
-```
+```text
 web/
-├── back/poo/
-├── front/
-│   ├── azertype-website/
-│   └── projects/
-└── phaser-projects/
+└── phaser-realtime/
+    ├── app/            → Phaser 3 draw, notification & quiz apps
+    ├── private-chat/   → Socket.io private rooms
+    └── public-chat/    → Socket.io public chat
 ```
 
 ## Run
 
-Open a child folder and follow its README (PHP server, static files, or `npm` for Phaser chats).
+Open `web/phaser-realtime/` and follow its README (`npm install && npm start`).
