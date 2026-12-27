@@ -4,18 +4,18 @@ Cross-platform mobile apps built with Flutter and Dart.
 
 ## Overview
 
-Applications covering state management, REST networking, geolocation, and Firebase-backed event polling.
+Apps covering state management, HTTP networking, geolocation, and Firebase-backed events.
 
 ## Stack
 
 - Flutter, Dart
 - Provider
 - HTTP, geolocation
-- Firebase (`event-poll`)
+- Firebase (event-poll)
 
 ## Layout
 
-```text
+```
 flutter/
 ├── event-poll/
 └── weather-app/
@@ -23,4 +23,4 @@ flutter/
 
 ## Run
 
-Open a child folder and run `flutter pub get && flutter run`.
+Open a child folder and run `flutter pub get` then `flutter run`.

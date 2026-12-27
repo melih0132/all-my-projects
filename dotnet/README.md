@@ -1,25 +1,25 @@
 # .NET
 
-Desktop, REST API, and Unity 3D work in C# / .NET.
+Desktop, API, and Unity work in C# / .NET.
 
 ## Overview
 
-ASP.NET Core APIs & WinUI 3 clients, WPF desktop apps, and a 3D Unity platformer (KUBE).
+ASP.NET Core APIs, WinUI 3 clients, WPF apps, and a Unity game.
 
 ## Stack
 
 - C#, .NET, ASP.NET Core, Entity Framework Core
 - WPF, WinUI 3, XAML
 - PostgreSQL, Swagger, xUnit / MSTest
-- Unity 3D
+- Unity
 
 ## Layout
 
-```text
+```
 dotnet/
-├── aspnet-core/   → Film & series APIs, WinUI 3 client, currency converter API & clients
-├── wpf/           → DortanApp (WPF + PostgreSQL) & Evit-Shuriken (WPF action game)
-└── unity/         → KUBE (3D Unity platformer, 23 levels)
+├── aspnet-core/   → Film/series APIs, WinUI 3, currency converter
+├── wpf/           → dortan-app, evit-shuriken
+└── unity/         → kube
 ```
 
 ## Run

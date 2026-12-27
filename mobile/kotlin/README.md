@@ -4,7 +4,7 @@ Android apps built with Kotlin and Jetpack Compose.
 
 ## Overview
 
-Material Design 3 Compose apps covering state hoisting, interactive inputs, lists, and animations. *(See also [melih0132/smarthome-lite](https://github.com/melih0132/smarthome-lite) for a full-stack Kotlin Android client.)*
+Material 3 Compose apps covering state, lists, input, and animations.
 
 ## Stack
 
@@ -15,7 +15,7 @@ Material Design 3 Compose apps covering state hoisting, interactive inputs, list
 
 ## Layout
 
-```text
+```
 kotlin/
 ├── tip-time/
 └── woof/

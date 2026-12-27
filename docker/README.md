@@ -1,10 +1,10 @@
-# Docker & Kubernetes
+# Docker
 
-Containerized multi-service stacks, Kubernetes deployments, and production-ready CI/CD apps.
+Container labs covering Compose stacks, Kubernetes, and multi-service apps.
 
 ## Overview
 
-Three stages: Docker Compose multi-service stacks, a Kubernetes sample application, and production todo applications with CI pipelines.
+Three stages: Compose services, a Kubernetes sample app, and multi-service todo applications with CI.
 
 ## Stack
 
@@ -15,7 +15,7 @@ Three stages: Docker Compose multi-service stacks, a Kubernetes sample applicati
 
 ## Layout
 
-```text
+```
 docker/
 ├── compose/
 │   ├── nodejs-mongodb/

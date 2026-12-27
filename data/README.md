@@ -1,14 +1,23 @@
-# Data & BI
+# Data
 
-Database modeling, SQL pipelines, and business intelligence dashboards.
+Database modeling, SQL pipelines, and BI dashboards.
+
+## Overview
+
+Relational modeling, PostgreSQL scripts, and Power BI reporting.
+
+## Stack
+
+- PostgreSQL, SQL
+- Excel, Power BI
 
 ## Layout
 
-```text
+```
 data/
-└── lpo/   → LPO Bird Counting (MCD/MLD, PostgreSQL schema & queries, Excel stats, Power BI dashboard)
+└── lpo/   → Bird counting (PostgreSQL, Power BI)
 ```
 
 ## Run
 
-Open `data/lpo/` and follow its `README.md`.
+Open a child folder and follow its README.

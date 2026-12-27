@@ -1,10 +1,10 @@
-# ASP.NET Core & WinUI 3
+# ASP.NET Core
 
-ASP.NET Core REST APIs and WinUI 3 desktop clients.
+ASP.NET Core APIs and WinUI 3 clients.
 
 ## Overview
 
-RESTful services, unit-tested controllers, currency conversion clients, and film rating apps backed by PostgreSQL.
+REST services, currency conversion clients, and film rating apps on PostgreSQL.
 
 ## Stack
 
@@ -15,7 +15,7 @@ RESTful services, unit-tested controllers, currency conversion clients, and film
 
 ## Layout
 
-```text
+```
 aspnet-core/
 ├── film-ratings-api/
 ├── film-ratings-app/
@@ -26,4 +26,4 @@ aspnet-core/
 
 ## Run
 
-Open a project folder and follow its README.
+Open a child folder and follow its README.

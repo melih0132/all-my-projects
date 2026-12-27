@@ -1,15 +1,24 @@
-# WPF Applications
+# WPF
 
-Desktop applications built with C#, WPF, and XAML.
+Desktop apps built with C#, WPF, and XAML.
+
+## Overview
+
+Reservation manager backed by PostgreSQL and a desktop action game.
+
+## Stack
+
+- C#, .NET, WPF, XAML
+- PostgreSQL
 
 ## Layout
 
-```text
+```
 wpf/
-├── dortan-app/      → Municipal activity reservation manager (WPF + PostgreSQL)
-└── evit-shuriken/   → Desktop action game (WPF / XAML)
+├── dortan-app/      → Municipal reservation manager (PostgreSQL)
+└── evit-shuriken/   → WPF action game
 ```
 
 ## Run
 
-Open a project folder and follow its README.
+Open a child folder and follow its README.
